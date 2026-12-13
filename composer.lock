@@ -1463,12 +1463,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/morfeditorial/machinima-core.git",
-                "reference": "c52c9e6eed03a82b1b8b4bc3a9910e7c578cfbaf"
+                "reference": "1a74b3c3665f1fc70f8f1668fe6e28866c070643"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/morfeditorial/machinima-core/zipball/c52c9e6eed03a82b1b8b4bc3a9910e7c578cfbaf",
-                "reference": "c52c9e6eed03a82b1b8b4bc3a9910e7c578cfbaf",
+                "url": "https://api.github.com/repos/morfeditorial/machinima-core/zipball/1a74b3c3665f1fc70f8f1668fe6e28866c070643",
+                "reference": "1a74b3c3665f1fc70f8f1668fe6e28866c070643",
                 "shasum": ""
             },
             "require": {
@@ -1543,7 +1543,7 @@
                 "issues": "https://github.com/morfeditorial/machinima-core/issues",
                 "source": "https://github.com/morfeditorial/machinima-core/tree/main"
             },
-            "time": "2026-12-13T21:03:15+00:00"
+            "time": "2026-12-13T21:12:26+00:00"
         },
         {
             "name": "morfeditorial/machinima-telegram-adapter",

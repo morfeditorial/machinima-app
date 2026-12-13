@@ -1552,12 +1552,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/morfeditorial/machinima-telegram-adapter.git",
-                "reference": "2596d393b5cee630ba5a9555824be07d4b04311e"
+                "reference": "0357526a58487a121bc9c5ac7b9babd97cfce49a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/morfeditorial/machinima-telegram-adapter/zipball/2596d393b5cee630ba5a9555824be07d4b04311e",
-                "reference": "2596d393b5cee630ba5a9555824be07d4b04311e",
+                "url": "https://api.github.com/repos/morfeditorial/machinima-telegram-adapter/zipball/0357526a58487a121bc9c5ac7b9babd97cfce49a",
+                "reference": "0357526a58487a121bc9c5ac7b9babd97cfce49a",
                 "shasum": ""
             },
             "require": {
@@ -1595,7 +1595,7 @@
                 "issues": "https://github.com/morfeditorial/machinima-telegram-adapter/issues",
                 "source": "https://github.com/morfeditorial/machinima-telegram-adapter/tree/main"
             },
-            "time": "2026-12-13T21:43:11+00:00"
+            "time": "2026-12-13T21:47:33+00:00"
         },
         {
             "name": "morfeditorial/telegram-bot-bundle",

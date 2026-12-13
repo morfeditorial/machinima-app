@@ -32,13 +32,14 @@ RUN composer install --no-dev --optimize-autoloader --no-interaction --no-script
 # Copy application code
 COPY . .
 
-# Create Symfony var directories
-RUN mkdir -p /app/var/cache /app/var/log /app/var/sessions \
-    && chmod -R 777 /app/var
+# Create Symfony var and writable public directories
+RUN mkdir -p /app/var/cache /app/var/log /app/var/sessions /app/public/avatars \
+    && chmod -R 777 /app/var \
+    && chown -R www-data:www-data /app/public/avatars
 
 # Warm up Symfony cache
 RUN php bin/console cache:warmup --no-interaction || true
-RUN TRUSTED_PROXIES=127.0.0.1 php bin/console assets:install public && chown -R www-data:www-data /app/var
+RUN TRUSTED_PROXIES=127.0.0.1 php bin/console assets:install public && chown -R www-data:www-data /app/var /app/public/avatars
 
 # Copy supervisor config
 COPY supervisord.conf /etc/supervisord.conf

@@ -6,4 +6,8 @@ mercure:
             jwt:
                 secret: '%env(MERCURE_JWT_SECRET)%'
                 publish: '*'
+                claims:
+                    iss: 'https://localhost'
+                    sub: 'machinima-app'
+                    client_id: 'machinima-app'
             # bus: messenger.bus.default

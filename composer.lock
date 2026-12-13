@@ -1463,12 +1463,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/morfeditorial/machinima-core.git",
-                "reference": "5f21828fd73a6a41f2dfbd34462516222cf0a30b"
+                "reference": "92c64bca7ab9fa208bfdfa4ee89110fad6be4322"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/morfeditorial/machinima-core/zipball/5f21828fd73a6a41f2dfbd34462516222cf0a30b",
-                "reference": "5f21828fd73a6a41f2dfbd34462516222cf0a30b",
+                "url": "https://api.github.com/repos/morfeditorial/machinima-core/zipball/92c64bca7ab9fa208bfdfa4ee89110fad6be4322",
+                "reference": "92c64bca7ab9fa208bfdfa4ee89110fad6be4322",
                 "shasum": ""
             },
             "require": {
@@ -1491,6 +1491,7 @@
                 "symfony/property-info": "8.1.*",
                 "symfony/security-bundle": "8.1.*",
                 "symfony/serializer": "8.1.*",
+                "symfony/translation": "8.1.*",
                 "symfony/twig-bundle": "8.1.*",
                 "symfony/workflow": "8.1.*",
                 "symfony/yaml": "8.1.*",
@@ -1543,7 +1544,7 @@
                 "issues": "https://github.com/morfeditorial/machinima-core/issues",
                 "source": "https://github.com/morfeditorial/machinima-core/tree/main"
             },
-            "time": "2026-12-13T21:20:27+00:00"
+            "time": "2026-12-13T21:35:50+00:00"
         },
         {
             "name": "morfeditorial/machinima-telegram-adapter",

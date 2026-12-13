@@ -27,6 +27,7 @@
         "symfony/framework-bundle": "8.1.*",
         "symfony/monolog-bundle": "^4.1",
         "symfony/runtime": "8.2.*",
+        "symfony/translation": "8.1.*",
         "symfony/yaml": "8.1.*"
     },
     "require-dev": {
